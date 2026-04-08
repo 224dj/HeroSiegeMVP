@@ -1,0 +1,4992 @@
+{
+  "generatedAt": "2026-04-07T10:28:51.564Z",
+  "source": "https://script.google.com/macros/s/AKfycbwRujuzBgR8f4XqQAo00l5hc3tcPwM6fbUdqLiiKMODgQ86PuHBga9yjwDCno5s32WDTw/exec",
+  "sheets": {
+    "MonsterInfo": {
+      "columns": [
+        "monster_id",
+        "monster_name",
+        "monster_grade",
+        "base_hp",
+        "base_atk",
+        "move_speed",
+        "atk_speed",
+        "atk_range",
+        "drop_gold_min",
+        "drop_gold_max"
+      ],
+      "types": [
+        "int",
+        "string",
+        "enum:MonsterGrade",
+        "int",
+        "int",
+        "float",
+        "float",
+        "float",
+        "int",
+        "int"
+      ],
+      "rows": [
+        {
+          "monster_id": 1001,
+          "monster_name": "좀비 워커",
+          "monster_grade": "Normal",
+          "base_hp": 100,
+          "base_atk": 10,
+          "move_speed": 2,
+          "atk_speed": 1,
+          "atk_range": 1.5,
+          "drop_gold_min": 1,
+          "drop_gold_max": 2
+        },
+        {
+          "monster_id": 1002,
+          "monster_name": "좀비 러너",
+          "monster_grade": "Normal",
+          "base_hp": 80,
+          "base_atk": 8,
+          "move_speed": 3.5,
+          "atk_speed": 1.2,
+          "atk_range": 1.5,
+          "drop_gold_min": 1,
+          "drop_gold_max": 3
+        },
+        {
+          "monster_id": 1003,
+          "monster_name": "좀비 탱커",
+          "monster_grade": "Normal",
+          "base_hp": 250,
+          "base_atk": 15,
+          "move_speed": 1.5,
+          "atk_speed": 0.8,
+          "atk_range": 1.5,
+          "drop_gold_min": 2,
+          "drop_gold_max": 4
+        },
+        {
+          "monster_id": 1004,
+          "monster_name": "독 좀비",
+          "monster_grade": "Elite",
+          "base_hp": 200,
+          "base_atk": 20,
+          "move_speed": 2.5,
+          "atk_speed": 1,
+          "atk_range": 2,
+          "drop_gold_min": 3,
+          "drop_gold_max": 5
+        },
+        {
+          "monster_id": 1005,
+          "monster_name": "폭발 좀비",
+          "monster_grade": "Elite",
+          "base_hp": 150,
+          "base_atk": 35,
+          "move_speed": 2,
+          "atk_speed": 0.5,
+          "atk_range": 1,
+          "drop_gold_min": 4,
+          "drop_gold_max": 6
+        },
+        {
+          "monster_id": 1006,
+          "monster_name": "거대 좀비",
+          "monster_grade": "MiniBoss",
+          "base_hp": 800,
+          "base_atk": 40,
+          "move_speed": 1,
+          "atk_speed": 0.6,
+          "atk_range": 2,
+          "drop_gold_min": 8,
+          "drop_gold_max": 12
+        },
+        {
+          "monster_id": 1007,
+          "monster_name": "스피터",
+          "monster_grade": "Elite",
+          "base_hp": 120,
+          "base_atk": 25,
+          "move_speed": 2,
+          "atk_speed": 0.8,
+          "atk_range": 4,
+          "drop_gold_min": 3,
+          "drop_gold_max": 5
+        },
+        {
+          "monster_id": 1008,
+          "monster_name": "크롤러",
+          "monster_grade": "Normal",
+          "base_hp": 60,
+          "base_atk": 12,
+          "move_speed": 4,
+          "atk_speed": 1.5,
+          "atk_range": 1,
+          "drop_gold_min": 1,
+          "drop_gold_max": 2
+        }
+      ]
+    },
+    "GoldInfo": {
+      "columns": [
+        "chapter_id",
+        "gold_carry_max",
+        "gold_collect_range",
+        "gold_collect_speed"
+      ],
+      "types": [
+        "int",
+        "int",
+        "float",
+        "float"
+      ],
+      "rows": [
+        {
+          "chapter_id": 1,
+          "gold_carry_max": 80,
+          "gold_collect_range": 3.2,
+          "gold_collect_speed": 5.5
+        },
+        {
+          "chapter_id": 2,
+          "gold_carry_max": 110,
+          "gold_collect_range": 3.4,
+          "gold_collect_speed": 6
+        },
+        {
+          "chapter_id": 3,
+          "gold_carry_max": 140,
+          "gold_collect_range": 3.6,
+          "gold_collect_speed": 6.5
+        },
+        {
+          "chapter_id": 4,
+          "gold_carry_max": 170,
+          "gold_collect_range": 3.8,
+          "gold_collect_speed": 7
+        },
+        {
+          "chapter_id": 5,
+          "gold_carry_max": 200,
+          "gold_collect_range": 4,
+          "gold_collect_speed": 7.5
+        },
+        {
+          "chapter_id": 6,
+          "gold_carry_max": 230,
+          "gold_collect_range": 4.2,
+          "gold_collect_speed": 8
+        },
+        {
+          "chapter_id": 7,
+          "gold_carry_max": 260,
+          "gold_collect_range": 4.4,
+          "gold_collect_speed": 8.5
+        },
+        {
+          "chapter_id": 8,
+          "gold_carry_max": 290,
+          "gold_collect_range": 4.6,
+          "gold_collect_speed": 9
+        },
+        {
+          "chapter_id": 9,
+          "gold_carry_max": 320,
+          "gold_collect_range": 4.8,
+          "gold_collect_speed": 9.5
+        },
+        {
+          "chapter_id": 10,
+          "gold_carry_max": 350,
+          "gold_collect_range": 5,
+          "gold_collect_speed": 10
+        }
+      ]
+    },
+    "WeaponInfo": {
+      "columns": [
+        "weapon_id",
+        "weapon_name",
+        "weapon_grade",
+        "atk",
+        "atk_speed",
+        "atk_range",
+        "projectile_speed",
+        "draw_weight"
+      ],
+      "types": [
+        "int",
+        "string",
+        "enum:WeaponGrade",
+        "int",
+        "float",
+        "float",
+        "float",
+        "int"
+      ],
+      "rows": [
+        {
+          "weapon_id": 2001,
+          "weapon_name": "녹슨 권총",
+          "weapon_grade": "Common",
+          "atk": 8,
+          "atk_speed": 1,
+          "atk_range": 5,
+          "projectile_speed": 10,
+          "draw_weight": 100
+        },
+        {
+          "weapon_id": 2002,
+          "weapon_name": "못 야구방망이",
+          "weapon_grade": "Common",
+          "atk": 15,
+          "atk_speed": 0.8,
+          "atk_range": 1.5,
+          "projectile_speed": 0,
+          "draw_weight": 100
+        },
+        {
+          "weapon_id": 2003,
+          "weapon_name": "산탄총",
+          "weapon_grade": "Uncommon",
+          "atk": 25,
+          "atk_speed": 0.6,
+          "atk_range": 4,
+          "projectile_speed": 8,
+          "draw_weight": 60
+        },
+        {
+          "weapon_id": 2004,
+          "weapon_name": "SMG",
+          "weapon_grade": "Uncommon",
+          "atk": 10,
+          "atk_speed": 2,
+          "atk_range": 5,
+          "projectile_speed": 12,
+          "draw_weight": 60
+        },
+        {
+          "weapon_id": 2005,
+          "weapon_name": "사냥용 라이플",
+          "weapon_grade": "Rare",
+          "atk": 40,
+          "atk_speed": 0.5,
+          "atk_range": 8,
+          "projectile_speed": 15,
+          "draw_weight": 30
+        },
+        {
+          "weapon_id": 2006,
+          "weapon_name": "전기톱",
+          "weapon_grade": "Rare",
+          "atk": 30,
+          "atk_speed": 1.5,
+          "atk_range": 1.5,
+          "projectile_speed": 0,
+          "draw_weight": 30
+        },
+        {
+          "weapon_id": 2007,
+          "weapon_name": "화염방사기",
+          "weapon_grade": "Epic",
+          "atk": 20,
+          "atk_speed": 3,
+          "atk_range": 3,
+          "projectile_speed": 6,
+          "draw_weight": 12
+        },
+        {
+          "weapon_id": 2008,
+          "weapon_name": "레일건",
+          "weapon_grade": "Epic",
+          "atk": 80,
+          "atk_speed": 0.3,
+          "atk_range": 10,
+          "projectile_speed": 20,
+          "draw_weight": 12
+        },
+        {
+          "weapon_id": 2009,
+          "weapon_name": "미니건",
+          "weapon_grade": "Legendary",
+          "atk": 15,
+          "atk_speed": 5,
+          "atk_range": 6,
+          "projectile_speed": 14,
+          "draw_weight": 4
+        },
+        {
+          "weapon_id": 2010,
+          "weapon_name": "플라즈마 캐논",
+          "weapon_grade": "Legendary",
+          "atk": 100,
+          "atk_speed": 0.4,
+          "atk_range": 7,
+          "projectile_speed": 10,
+          "draw_weight": 4
+        }
+      ]
+    },
+    "WeaponDraw": {
+      "columns": [
+        "draw_level",
+        "draw_cost",
+        "grade_weight_common",
+        "grade_weight_uncommon",
+        "grade_weight_rare",
+        "grade_weight_epic",
+        "grade_weight_legendary"
+      ],
+      "types": [
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int"
+      ],
+      "rows": [
+        {
+          "draw_level": 1,
+          "draw_cost": 10,
+          "grade_weight_common": 60,
+          "grade_weight_uncommon": 25,
+          "grade_weight_rare": 10,
+          "grade_weight_epic": 4,
+          "grade_weight_legendary": 1
+        },
+        {
+          "draw_level": 2,
+          "draw_cost": 15,
+          "grade_weight_common": 50,
+          "grade_weight_uncommon": 28,
+          "grade_weight_rare": 14,
+          "grade_weight_epic": 6,
+          "grade_weight_legendary": 2
+        },
+        {
+          "draw_level": 3,
+          "draw_cost": 22,
+          "grade_weight_common": 40,
+          "grade_weight_uncommon": 30,
+          "grade_weight_rare": 18,
+          "grade_weight_epic": 9,
+          "grade_weight_legendary": 3
+        },
+        {
+          "draw_level": 4,
+          "draw_cost": 32,
+          "grade_weight_common": 30,
+          "grade_weight_uncommon": 30,
+          "grade_weight_rare": 22,
+          "grade_weight_epic": 13,
+          "grade_weight_legendary": 5
+        },
+        {
+          "draw_level": 5,
+          "draw_cost": 45,
+          "grade_weight_common": 20,
+          "grade_weight_uncommon": 28,
+          "grade_weight_rare": 26,
+          "grade_weight_epic": 18,
+          "grade_weight_legendary": 8
+        },
+        {
+          "draw_level": 6,
+          "draw_cost": 65,
+          "grade_weight_common": 12,
+          "grade_weight_uncommon": 24,
+          "grade_weight_rare": 28,
+          "grade_weight_epic": 24,
+          "grade_weight_legendary": 12
+        },
+        {
+          "draw_level": 7,
+          "draw_cost": 90,
+          "grade_weight_common": 5,
+          "grade_weight_uncommon": 18,
+          "grade_weight_rare": 30,
+          "grade_weight_epic": 30,
+          "grade_weight_legendary": 17
+        },
+        {
+          "draw_level": 8,
+          "draw_cost": 130,
+          "grade_weight_common": 0,
+          "grade_weight_uncommon": 10,
+          "grade_weight_rare": 28,
+          "grade_weight_epic": 35,
+          "grade_weight_legendary": 27
+        }
+      ]
+    },
+    "WeaponBonusCount": {
+      "columns": [
+        "weapon_grade",
+        "bonus_count"
+      ],
+      "types": [
+        "enum:WeaponGrade",
+        "int"
+      ],
+      "rows": [
+        {
+          "weapon_grade": "Common",
+          "bonus_count": 0
+        },
+        {
+          "weapon_grade": "Uncommon",
+          "bonus_count": 0
+        },
+        {
+          "weapon_grade": "Rare",
+          "bonus_count": 1
+        },
+        {
+          "weapon_grade": "Epic",
+          "bonus_count": 1
+        },
+        {
+          "weapon_grade": "Legendary",
+          "bonus_count": 2
+        }
+      ]
+    },
+    "WeaponBonusPool": {
+      "columns": [
+        "pool_id",
+        "weapon_grade",
+        "bonus_type",
+        "weight",
+        "min_value",
+        "max_value"
+      ],
+      "types": [
+        "int",
+        "enum:WeaponGrade",
+        "enum:BonusType",
+        "int",
+        "float",
+        "float"
+      ],
+      "rows": [
+        {
+          "pool_id": 1,
+          "weapon_grade": "Rare",
+          "bonus_type": "AtkUp",
+          "weight": 50,
+          "min_value": 3,
+          "max_value": 8
+        },
+        {
+          "pool_id": 2,
+          "weapon_grade": "Rare",
+          "bonus_type": "Lifesteal",
+          "weight": 30,
+          "min_value": 1,
+          "max_value": 3
+        },
+        {
+          "pool_id": 3,
+          "weapon_grade": "Rare",
+          "bonus_type": "GoldCapUp",
+          "weight": 20,
+          "min_value": 5,
+          "max_value": 10
+        },
+        {
+          "pool_id": 4,
+          "weapon_grade": "Epic",
+          "bonus_type": "AtkUp",
+          "weight": 40,
+          "min_value": 8,
+          "max_value": 15
+        },
+        {
+          "pool_id": 5,
+          "weapon_grade": "Epic",
+          "bonus_type": "Lifesteal",
+          "weight": 35,
+          "min_value": 3,
+          "max_value": 6
+        },
+        {
+          "pool_id": 6,
+          "weapon_grade": "Epic",
+          "bonus_type": "GoldCapUp",
+          "weight": 25,
+          "min_value": 10,
+          "max_value": 18
+        },
+        {
+          "pool_id": 7,
+          "weapon_grade": "Legendary",
+          "bonus_type": "AtkUp",
+          "weight": 35,
+          "min_value": 15,
+          "max_value": 25
+        },
+        {
+          "pool_id": 8,
+          "weapon_grade": "Legendary",
+          "bonus_type": "Lifesteal",
+          "weight": 30,
+          "min_value": 5,
+          "max_value": 10
+        },
+        {
+          "pool_id": 9,
+          "weapon_grade": "Legendary",
+          "bonus_type": "GoldCapUp",
+          "weight": 35,
+          "min_value": 15,
+          "max_value": 25
+        }
+      ]
+    },
+    "TurretInfo": {
+      "columns": [
+        "turret_id",
+        "turret_name",
+        "turret_type",
+        "base_atk",
+        "base_atk_speed",
+        "base_atk_range"
+      ],
+      "types": [
+        "int",
+        "string",
+        "enum:TurretType",
+        "int",
+        "float",
+        "float"
+      ],
+      "rows": [
+        {
+          "turret_id": 1,
+          "turret_name": "좌측 기관총 포탑",
+          "turret_type": "MachineGun",
+          "base_atk": 5,
+          "base_atk_speed": 2,
+          "base_atk_range": 6
+        },
+        {
+          "turret_id": 2,
+          "turret_name": "우측 대포 포탑",
+          "turret_type": "Cannon",
+          "base_atk": 30,
+          "base_atk_speed": 0.5,
+          "base_atk_range": 8
+        }
+      ]
+    },
+    "TurretUpgrade": {
+      "columns": [
+        "turret_id",
+        "upgrade_level",
+        "upgrade_cost",
+        "atk_add",
+        "atk_speed_add",
+        "atk_range_add"
+      ],
+      "types": [
+        "int",
+        "int",
+        "int",
+        "int",
+        "float",
+        "float"
+      ],
+      "rows": [
+        {
+          "turret_id": 1,
+          "upgrade_level": 1,
+          "upgrade_cost": 10,
+          "atk_add": 2,
+          "atk_speed_add": 0.1,
+          "atk_range_add": 0.2
+        },
+        {
+          "turret_id": 1,
+          "upgrade_level": 2,
+          "upgrade_cost": 24,
+          "atk_add": 4,
+          "atk_speed_add": 0.2,
+          "atk_range_add": 0.4
+        },
+        {
+          "turret_id": 1,
+          "upgrade_level": 3,
+          "upgrade_cost": 42,
+          "atk_add": 6,
+          "atk_speed_add": 0.3,
+          "atk_range_add": 0.6
+        },
+        {
+          "turret_id": 1,
+          "upgrade_level": 4,
+          "upgrade_cost": 64,
+          "atk_add": 8,
+          "atk_speed_add": 0.4,
+          "atk_range_add": 0.8
+        },
+        {
+          "turret_id": 1,
+          "upgrade_level": 5,
+          "upgrade_cost": 90,
+          "atk_add": 10,
+          "atk_speed_add": 0.5,
+          "atk_range_add": 1
+        },
+        {
+          "turret_id": 1,
+          "upgrade_level": 6,
+          "upgrade_cost": 120,
+          "atk_add": 12,
+          "atk_speed_add": 0.6,
+          "atk_range_add": 1.2
+        },
+        {
+          "turret_id": 1,
+          "upgrade_level": 7,
+          "upgrade_cost": 154,
+          "atk_add": 14,
+          "atk_speed_add": 0.7,
+          "atk_range_add": 1.4
+        },
+        {
+          "turret_id": 1,
+          "upgrade_level": 8,
+          "upgrade_cost": 192,
+          "atk_add": 16,
+          "atk_speed_add": 0.8,
+          "atk_range_add": 1.6
+        },
+        {
+          "turret_id": 1,
+          "upgrade_level": 9,
+          "upgrade_cost": 234,
+          "atk_add": 18,
+          "atk_speed_add": 0.9,
+          "atk_range_add": 1.8
+        },
+        {
+          "turret_id": 1,
+          "upgrade_level": 10,
+          "upgrade_cost": 280,
+          "atk_add": 20,
+          "atk_speed_add": 1,
+          "atk_range_add": 2
+        },
+        {
+          "turret_id": 2,
+          "upgrade_level": 1,
+          "upgrade_cost": 15,
+          "atk_add": 8,
+          "atk_speed_add": 0.03,
+          "atk_range_add": 0.3
+        },
+        {
+          "turret_id": 2,
+          "upgrade_level": 2,
+          "upgrade_cost": 36,
+          "atk_add": 16,
+          "atk_speed_add": 0.06,
+          "atk_range_add": 0.6
+        },
+        {
+          "turret_id": 2,
+          "upgrade_level": 3,
+          "upgrade_cost": 63,
+          "atk_add": 24,
+          "atk_speed_add": 0.09,
+          "atk_range_add": 0.9
+        },
+        {
+          "turret_id": 2,
+          "upgrade_level": 4,
+          "upgrade_cost": 96,
+          "atk_add": 32,
+          "atk_speed_add": 0.12,
+          "atk_range_add": 1.2
+        },
+        {
+          "turret_id": 2,
+          "upgrade_level": 5,
+          "upgrade_cost": 135,
+          "atk_add": 40,
+          "atk_speed_add": 0.15,
+          "atk_range_add": 1.5
+        },
+        {
+          "turret_id": 2,
+          "upgrade_level": 6,
+          "upgrade_cost": 180,
+          "atk_add": 48,
+          "atk_speed_add": 0.18,
+          "atk_range_add": 1.8
+        },
+        {
+          "turret_id": 2,
+          "upgrade_level": 7,
+          "upgrade_cost": 231,
+          "atk_add": 56,
+          "atk_speed_add": 0.21,
+          "atk_range_add": 2.1
+        },
+        {
+          "turret_id": 2,
+          "upgrade_level": 8,
+          "upgrade_cost": 288,
+          "atk_add": 64,
+          "atk_speed_add": 0.24,
+          "atk_range_add": 2.4
+        },
+        {
+          "turret_id": 2,
+          "upgrade_level": 9,
+          "upgrade_cost": 351,
+          "atk_add": 72,
+          "atk_speed_add": 0.27,
+          "atk_range_add": 2.7
+        },
+        {
+          "turret_id": 2,
+          "upgrade_level": 10,
+          "upgrade_cost": 420,
+          "atk_add": 80,
+          "atk_speed_add": 0.3,
+          "atk_range_add": 3
+        }
+      ]
+    },
+    "UpgradeInfo": {
+      "columns": [
+        "upgrade_id",
+        "upgrade_type",
+        "upgrade_name",
+        "stat_type",
+        "value_per_level",
+        "max_level",
+        "base_cost",
+        "cost_increase"
+      ],
+      "types": [
+        "int",
+        "enum:UpgradeType",
+        "string",
+        "enum:StatType",
+        "float",
+        "int",
+        "int",
+        "int"
+      ],
+      "rows": [
+        {
+          "upgrade_id": 3001,
+          "upgrade_type": "Stat",
+          "upgrade_name": "최대 체력 강화",
+          "stat_type": "MaxHp",
+          "value_per_level": 20,
+          "max_level": 20,
+          "base_cost": 5,
+          "cost_increase": 3
+        },
+        {
+          "upgrade_id": 3002,
+          "upgrade_type": "Stat",
+          "upgrade_name": "공격력 강화",
+          "stat_type": "Atk",
+          "value_per_level": 3,
+          "max_level": 20,
+          "base_cost": 5,
+          "cost_increase": 3
+        },
+        {
+          "upgrade_id": 3003,
+          "upgrade_type": "Stat",
+          "upgrade_name": "공격 속도 강화",
+          "stat_type": "AtkSpeed",
+          "value_per_level": 0.05,
+          "max_level": 15,
+          "base_cost": 8,
+          "cost_increase": 4
+        },
+        {
+          "upgrade_id": 3004,
+          "upgrade_type": "Stat",
+          "upgrade_name": "이동 속도 강화",
+          "stat_type": "MoveSpeed",
+          "value_per_level": 0.15,
+          "max_level": 10,
+          "base_cost": 6,
+          "cost_increase": 3
+        },
+        {
+          "upgrade_id": 3005,
+          "upgrade_type": "Stat",
+          "upgrade_name": "골드 수집 범위 강화",
+          "stat_type": "GoldCollectRange",
+          "value_per_level": 0.3,
+          "max_level": 10,
+          "base_cost": 6,
+          "cost_increase": 4
+        },
+        {
+          "upgrade_id": 3006,
+          "upgrade_type": "Stat",
+          "upgrade_name": "골드 보유량 강화",
+          "stat_type": "GoldCarryMax",
+          "value_per_level": 10,
+          "max_level": 15,
+          "base_cost": 8,
+          "cost_increase": 5
+        },
+        {
+          "upgrade_id": 3007,
+          "upgrade_type": "WeaponDraw",
+          "upgrade_name": "무기 뽑기 확률 강화",
+          "stat_type": null,
+          "value_per_level": 1,
+          "max_level": 8,
+          "base_cost": 10,
+          "cost_increase": 8
+        },
+        {
+          "upgrade_id": 3008,
+          "upgrade_type": "BaseHp",
+          "upgrade_name": "기지 체력 강화",
+          "stat_type": null,
+          "value_per_level": 50,
+          "max_level": 15,
+          "base_cost": 10,
+          "cost_increase": 5
+        }
+      ]
+    },
+    "ChapterUpgradeLimit": {
+      "columns": [
+        "chapter_id",
+        "upgrade_id",
+        "start_level",
+        "max_level"
+      ],
+      "types": [
+        "int",
+        "int",
+        "int",
+        "int"
+      ],
+      "rows": [
+        {
+          "chapter_id": 1,
+          "upgrade_id": 3001,
+          "start_level": 0,
+          "max_level": 4
+        },
+        {
+          "chapter_id": 1,
+          "upgrade_id": 3002,
+          "start_level": 0,
+          "max_level": 4
+        },
+        {
+          "chapter_id": 1,
+          "upgrade_id": 3003,
+          "start_level": 0,
+          "max_level": 4
+        },
+        {
+          "chapter_id": 1,
+          "upgrade_id": 3004,
+          "start_level": 0,
+          "max_level": 4
+        },
+        {
+          "chapter_id": 1,
+          "upgrade_id": 3005,
+          "start_level": 0,
+          "max_level": 4
+        },
+        {
+          "chapter_id": 1,
+          "upgrade_id": 3006,
+          "start_level": 0,
+          "max_level": 4
+        },
+        {
+          "chapter_id": 1,
+          "upgrade_id": 3007,
+          "start_level": 0,
+          "max_level": 4
+        },
+        {
+          "chapter_id": 1,
+          "upgrade_id": 3008,
+          "start_level": 0,
+          "max_level": 4
+        },
+        {
+          "chapter_id": 2,
+          "upgrade_id": 3001,
+          "start_level": 1,
+          "max_level": 6
+        },
+        {
+          "chapter_id": 2,
+          "upgrade_id": 3002,
+          "start_level": 1,
+          "max_level": 6
+        },
+        {
+          "chapter_id": 2,
+          "upgrade_id": 3003,
+          "start_level": 1,
+          "max_level": 6
+        },
+        {
+          "chapter_id": 2,
+          "upgrade_id": 3004,
+          "start_level": 1,
+          "max_level": 6
+        },
+        {
+          "chapter_id": 2,
+          "upgrade_id": 3005,
+          "start_level": 1,
+          "max_level": 6
+        },
+        {
+          "chapter_id": 2,
+          "upgrade_id": 3006,
+          "start_level": 1,
+          "max_level": 6
+        },
+        {
+          "chapter_id": 2,
+          "upgrade_id": 3007,
+          "start_level": 1,
+          "max_level": 6
+        },
+        {
+          "chapter_id": 2,
+          "upgrade_id": 3008,
+          "start_level": 1,
+          "max_level": 6
+        },
+        {
+          "chapter_id": 3,
+          "upgrade_id": 3001,
+          "start_level": 2,
+          "max_level": 8
+        },
+        {
+          "chapter_id": 3,
+          "upgrade_id": 3002,
+          "start_level": 2,
+          "max_level": 8
+        },
+        {
+          "chapter_id": 3,
+          "upgrade_id": 3003,
+          "start_level": 2,
+          "max_level": 8
+        },
+        {
+          "chapter_id": 3,
+          "upgrade_id": 3004,
+          "start_level": 2,
+          "max_level": 8
+        },
+        {
+          "chapter_id": 3,
+          "upgrade_id": 3005,
+          "start_level": 2,
+          "max_level": 8
+        },
+        {
+          "chapter_id": 3,
+          "upgrade_id": 3006,
+          "start_level": 2,
+          "max_level": 8
+        },
+        {
+          "chapter_id": 3,
+          "upgrade_id": 3007,
+          "start_level": 2,
+          "max_level": 8
+        },
+        {
+          "chapter_id": 3,
+          "upgrade_id": 3008,
+          "start_level": 2,
+          "max_level": 8
+        },
+        {
+          "chapter_id": 4,
+          "upgrade_id": 3001,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 4,
+          "upgrade_id": 3002,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 4,
+          "upgrade_id": 3003,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 4,
+          "upgrade_id": 3004,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 4,
+          "upgrade_id": 3005,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 4,
+          "upgrade_id": 3006,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 4,
+          "upgrade_id": 3007,
+          "start_level": 3,
+          "max_level": 8
+        },
+        {
+          "chapter_id": 4,
+          "upgrade_id": 3008,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 5,
+          "upgrade_id": 3001,
+          "start_level": 3,
+          "max_level": 11
+        },
+        {
+          "chapter_id": 5,
+          "upgrade_id": 3002,
+          "start_level": 3,
+          "max_level": 11
+        },
+        {
+          "chapter_id": 5,
+          "upgrade_id": 3003,
+          "start_level": 3,
+          "max_level": 11
+        },
+        {
+          "chapter_id": 5,
+          "upgrade_id": 3004,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 5,
+          "upgrade_id": 3005,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 5,
+          "upgrade_id": 3006,
+          "start_level": 3,
+          "max_level": 11
+        },
+        {
+          "chapter_id": 5,
+          "upgrade_id": 3007,
+          "start_level": 3,
+          "max_level": 8
+        },
+        {
+          "chapter_id": 5,
+          "upgrade_id": 3008,
+          "start_level": 3,
+          "max_level": 11
+        },
+        {
+          "chapter_id": 6,
+          "upgrade_id": 3001,
+          "start_level": 3,
+          "max_level": 12
+        },
+        {
+          "chapter_id": 6,
+          "upgrade_id": 3002,
+          "start_level": 3,
+          "max_level": 12
+        },
+        {
+          "chapter_id": 6,
+          "upgrade_id": 3003,
+          "start_level": 3,
+          "max_level": 12
+        },
+        {
+          "chapter_id": 6,
+          "upgrade_id": 3004,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 6,
+          "upgrade_id": 3005,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 6,
+          "upgrade_id": 3006,
+          "start_level": 3,
+          "max_level": 12
+        },
+        {
+          "chapter_id": 6,
+          "upgrade_id": 3007,
+          "start_level": 3,
+          "max_level": 8
+        },
+        {
+          "chapter_id": 6,
+          "upgrade_id": 3008,
+          "start_level": 3,
+          "max_level": 12
+        },
+        {
+          "chapter_id": 7,
+          "upgrade_id": 3001,
+          "start_level": 3,
+          "max_level": 13
+        },
+        {
+          "chapter_id": 7,
+          "upgrade_id": 3002,
+          "start_level": 3,
+          "max_level": 13
+        },
+        {
+          "chapter_id": 7,
+          "upgrade_id": 3003,
+          "start_level": 3,
+          "max_level": 13
+        },
+        {
+          "chapter_id": 7,
+          "upgrade_id": 3004,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 7,
+          "upgrade_id": 3005,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 7,
+          "upgrade_id": 3006,
+          "start_level": 3,
+          "max_level": 13
+        },
+        {
+          "chapter_id": 7,
+          "upgrade_id": 3007,
+          "start_level": 3,
+          "max_level": 8
+        },
+        {
+          "chapter_id": 7,
+          "upgrade_id": 3008,
+          "start_level": 3,
+          "max_level": 13
+        },
+        {
+          "chapter_id": 8,
+          "upgrade_id": 3001,
+          "start_level": 3,
+          "max_level": 14
+        },
+        {
+          "chapter_id": 8,
+          "upgrade_id": 3002,
+          "start_level": 3,
+          "max_level": 14
+        },
+        {
+          "chapter_id": 8,
+          "upgrade_id": 3003,
+          "start_level": 3,
+          "max_level": 14
+        },
+        {
+          "chapter_id": 8,
+          "upgrade_id": 3004,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 8,
+          "upgrade_id": 3005,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 8,
+          "upgrade_id": 3006,
+          "start_level": 3,
+          "max_level": 14
+        },
+        {
+          "chapter_id": 8,
+          "upgrade_id": 3007,
+          "start_level": 3,
+          "max_level": 8
+        },
+        {
+          "chapter_id": 8,
+          "upgrade_id": 3008,
+          "start_level": 3,
+          "max_level": 14
+        },
+        {
+          "chapter_id": 9,
+          "upgrade_id": 3001,
+          "start_level": 3,
+          "max_level": 15
+        },
+        {
+          "chapter_id": 9,
+          "upgrade_id": 3002,
+          "start_level": 3,
+          "max_level": 15
+        },
+        {
+          "chapter_id": 9,
+          "upgrade_id": 3003,
+          "start_level": 3,
+          "max_level": 15
+        },
+        {
+          "chapter_id": 9,
+          "upgrade_id": 3004,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 9,
+          "upgrade_id": 3005,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 9,
+          "upgrade_id": 3006,
+          "start_level": 3,
+          "max_level": 15
+        },
+        {
+          "chapter_id": 9,
+          "upgrade_id": 3007,
+          "start_level": 3,
+          "max_level": 8
+        },
+        {
+          "chapter_id": 9,
+          "upgrade_id": 3008,
+          "start_level": 3,
+          "max_level": 15
+        },
+        {
+          "chapter_id": 10,
+          "upgrade_id": 3001,
+          "start_level": 3,
+          "max_level": 16
+        },
+        {
+          "chapter_id": 10,
+          "upgrade_id": 3002,
+          "start_level": 3,
+          "max_level": 16
+        },
+        {
+          "chapter_id": 10,
+          "upgrade_id": 3003,
+          "start_level": 3,
+          "max_level": 15
+        },
+        {
+          "chapter_id": 10,
+          "upgrade_id": 3004,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 10,
+          "upgrade_id": 3005,
+          "start_level": 3,
+          "max_level": 10
+        },
+        {
+          "chapter_id": 10,
+          "upgrade_id": 3006,
+          "start_level": 3,
+          "max_level": 15
+        },
+        {
+          "chapter_id": 10,
+          "upgrade_id": 3007,
+          "start_level": 3,
+          "max_level": 8
+        },
+        {
+          "chapter_id": 10,
+          "upgrade_id": 3008,
+          "start_level": 3,
+          "max_level": 15
+        }
+      ]
+    },
+    "BossInfo": {
+      "columns": [
+        "boss_id",
+        "boss_name",
+        "base_hp",
+        "base_atk",
+        "move_speed",
+        "atk_speed",
+        "atk_range",
+        "chase_range",
+        "recovery_rate"
+      ],
+      "types": [
+        "int",
+        "string",
+        "int",
+        "int",
+        "float",
+        "float",
+        "float",
+        "float",
+        "float"
+      ],
+      "rows": [
+        {
+          "boss_id": 5001,
+          "boss_name": "좀비 킹",
+          "base_hp": 2000,
+          "base_atk": 30,
+          "move_speed": 2,
+          "atk_speed": 0.8,
+          "atk_range": 2,
+          "chase_range": 8,
+          "recovery_rate": 15
+        },
+        {
+          "boss_id": 5002,
+          "boss_name": "독가스 여왕",
+          "base_hp": 2000,
+          "base_atk": 35,
+          "move_speed": 2.5,
+          "atk_speed": 1,
+          "atk_range": 3,
+          "chase_range": 8,
+          "recovery_rate": 15
+        },
+        {
+          "boss_id": 5003,
+          "boss_name": "강철 거인",
+          "base_hp": 2500,
+          "base_atk": 40,
+          "move_speed": 1.5,
+          "atk_speed": 0.6,
+          "atk_range": 2.5,
+          "chase_range": 10,
+          "recovery_rate": 15
+        },
+        {
+          "boss_id": 5004,
+          "boss_name": "스크리머",
+          "base_hp": 1800,
+          "base_atk": 45,
+          "move_speed": 3,
+          "atk_speed": 1.2,
+          "atk_range": 2,
+          "chase_range": 8,
+          "recovery_rate": 15
+        },
+        {
+          "boss_id": 5005,
+          "boss_name": "부패한 장군",
+          "base_hp": 2200,
+          "base_atk": 50,
+          "move_speed": 2,
+          "atk_speed": 0.8,
+          "atk_range": 3,
+          "chase_range": 10,
+          "recovery_rate": 15
+        },
+        {
+          "boss_id": 5006,
+          "boss_name": "변이체 알파",
+          "base_hp": 2500,
+          "base_atk": 55,
+          "move_speed": 2.5,
+          "atk_speed": 1,
+          "atk_range": 2.5,
+          "chase_range": 10,
+          "recovery_rate": 15
+        },
+        {
+          "boss_id": 5007,
+          "boss_name": "네크로맨서",
+          "base_hp": 2000,
+          "base_atk": 60,
+          "move_speed": 2,
+          "atk_speed": 0.7,
+          "atk_range": 5,
+          "chase_range": 12,
+          "recovery_rate": 15
+        },
+        {
+          "boss_id": 5008,
+          "boss_name": "티탄",
+          "base_hp": 3000,
+          "base_atk": 65,
+          "move_speed": 1,
+          "atk_speed": 0.5,
+          "atk_range": 3,
+          "chase_range": 12,
+          "recovery_rate": 15
+        },
+        {
+          "boss_id": 5009,
+          "boss_name": "오메가 좀비",
+          "base_hp": 2500,
+          "base_atk": 70,
+          "move_speed": 2.5,
+          "atk_speed": 1,
+          "atk_range": 3,
+          "chase_range": 12,
+          "recovery_rate": 15
+        },
+        {
+          "boss_id": 5010,
+          "boss_name": "최종 숙주",
+          "base_hp": 3000,
+          "base_atk": 80,
+          "move_speed": 3,
+          "atk_speed": 1.2,
+          "atk_range": 3.5,
+          "chase_range": 15,
+          "recovery_rate": 15
+        }
+      ]
+    },
+    "ChapterInfo": {
+      "columns": [
+        "chapter_id",
+        "chapter_name",
+        "unlock_condition",
+        "base_hp",
+        "boss_id",
+        "enemy_hp_mult",
+        "enemy_atk_mult",
+        "boss_hp_mult",
+        "boss_atk_mult",
+        "clear_reward_perm_currency"
+      ],
+      "types": [
+        "int",
+        "string",
+        "string",
+        "int",
+        "int",
+        "float",
+        "float",
+        "float",
+        "float",
+        "int"
+      ],
+      "rows": [
+        {
+          "chapter_id": 1,
+          "chapter_name": "폐허의 거리",
+          "unlock_condition": "없음 (기본 해금)",
+          "base_hp": 500,
+          "boss_id": 5001,
+          "enemy_hp_mult": 1,
+          "enemy_atk_mult": 1,
+          "boss_hp_mult": 1,
+          "boss_atk_mult": 1,
+          "clear_reward_perm_currency": 10
+        },
+        {
+          "chapter_id": 2,
+          "chapter_name": "버려진 마트",
+          "unlock_condition": "챕터1 클리어",
+          "base_hp": 600,
+          "boss_id": 5002,
+          "enemy_hp_mult": 1.3,
+          "enemy_atk_mult": 1.2,
+          "boss_hp_mult": 1.5,
+          "boss_atk_mult": 1.3,
+          "clear_reward_perm_currency": 15
+        },
+        {
+          "chapter_id": 3,
+          "chapter_name": "지하 주차장",
+          "unlock_condition": "챕터2 클리어",
+          "base_hp": 750,
+          "boss_id": 5003,
+          "enemy_hp_mult": 1.7,
+          "enemy_atk_mult": 1.4,
+          "boss_hp_mult": 2,
+          "boss_atk_mult": 1.6,
+          "clear_reward_perm_currency": 20
+        },
+        {
+          "chapter_id": 4,
+          "chapter_name": "붕괴된 고속도로",
+          "unlock_condition": "챕터3 클리어",
+          "base_hp": 900,
+          "boss_id": 5004,
+          "enemy_hp_mult": 2.2,
+          "enemy_atk_mult": 1.7,
+          "boss_hp_mult": 2.8,
+          "boss_atk_mult": 2,
+          "clear_reward_perm_currency": 28
+        },
+        {
+          "chapter_id": 5,
+          "chapter_name": "오염된 공원",
+          "unlock_condition": "챕터4 클리어",
+          "base_hp": 1100,
+          "boss_id": 5005,
+          "enemy_hp_mult": 2.8,
+          "enemy_atk_mult": 2,
+          "boss_hp_mult": 3.5,
+          "boss_atk_mult": 2.5,
+          "clear_reward_perm_currency": 36
+        },
+        {
+          "chapter_id": 6,
+          "chapter_name": "병원 폐허",
+          "unlock_condition": "챕터5 클리어",
+          "base_hp": 1350,
+          "boss_id": 5006,
+          "enemy_hp_mult": 3.5,
+          "enemy_atk_mult": 2.5,
+          "boss_hp_mult": 4.5,
+          "boss_atk_mult": 3,
+          "clear_reward_perm_currency": 45
+        },
+        {
+          "chapter_id": 7,
+          "chapter_name": "지하 연구소",
+          "unlock_condition": "챕터6 클리어",
+          "base_hp": 1600,
+          "boss_id": 5007,
+          "enemy_hp_mult": 4.5,
+          "enemy_atk_mult": 3,
+          "boss_hp_mult": 5.5,
+          "boss_atk_mult": 3.8,
+          "clear_reward_perm_currency": 55
+        },
+        {
+          "chapter_id": 8,
+          "chapter_name": "군사 기지",
+          "unlock_condition": "챕터7 클리어",
+          "base_hp": 2000,
+          "boss_id": 5008,
+          "enemy_hp_mult": 5.5,
+          "enemy_atk_mult": 3.8,
+          "boss_hp_mult": 7,
+          "boss_atk_mult": 4.5,
+          "clear_reward_perm_currency": 68
+        },
+        {
+          "chapter_id": 9,
+          "chapter_name": "도심 폐허",
+          "unlock_condition": "챕터8 클리어",
+          "base_hp": 2500,
+          "boss_id": 5009,
+          "enemy_hp_mult": 7,
+          "enemy_atk_mult": 4.5,
+          "boss_hp_mult": 9,
+          "boss_atk_mult": 5.5,
+          "clear_reward_perm_currency": 82
+        },
+        {
+          "chapter_id": 10,
+          "chapter_name": "최종 거점",
+          "unlock_condition": "챕터9 클리어",
+          "base_hp": 3000,
+          "boss_id": 5010,
+          "enemy_hp_mult": 9,
+          "enemy_atk_mult": 5.5,
+          "boss_hp_mult": 12,
+          "boss_atk_mult": 7,
+          "clear_reward_perm_currency": 100
+        }
+      ]
+    },
+    "DifficultyPhase": {
+      "columns": [
+        "chapter_id",
+        "phase",
+        "trigger_time",
+        "spawn_type",
+        "spawn_interval",
+        "spawn_count_min",
+        "spawn_count_max",
+        "monster_id",
+        "weight",
+        "hp_mult",
+        "atk_mult"
+      ],
+      "types": [
+        "int",
+        "int",
+        "float",
+        "enum:SpawnType",
+        "float",
+        "int",
+        "int",
+        "int",
+        "int",
+        "float",
+        "float"
+      ],
+      "rows": [
+        {
+          "chapter_id": 1,
+          "phase": 0,
+          "trigger_time": 0,
+          "spawn_type": "Random",
+          "spawn_interval": 3,
+          "spawn_count_min": 1,
+          "spawn_count_max": 2,
+          "monster_id": 1001,
+          "weight": 100,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 1,
+          "phase": 0,
+          "trigger_time": 0,
+          "spawn_type": "Random",
+          "spawn_interval": 3,
+          "spawn_count_min": 1,
+          "spawn_count_max": 2,
+          "monster_id": 1002,
+          "weight": 80,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 1,
+          "phase": 0,
+          "trigger_time": 0,
+          "spawn_type": "Random",
+          "spawn_interval": 3,
+          "spawn_count_min": 1,
+          "spawn_count_max": 2,
+          "monster_id": 1008,
+          "weight": 60,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 1,
+          "phase": 1,
+          "trigger_time": 60,
+          "spawn_type": "Random",
+          "spawn_interval": 2.5,
+          "spawn_count_min": 2,
+          "spawn_count_max": 3,
+          "monster_id": 1001,
+          "weight": 80,
+          "hp_mult": 1.2,
+          "atk_mult": 1.1
+        },
+        {
+          "chapter_id": 1,
+          "phase": 1,
+          "trigger_time": 60,
+          "spawn_type": "Random",
+          "spawn_interval": 2.5,
+          "spawn_count_min": 2,
+          "spawn_count_max": 3,
+          "monster_id": 1002,
+          "weight": 90,
+          "hp_mult": 1.2,
+          "atk_mult": 1.1
+        },
+        {
+          "chapter_id": 1,
+          "phase": 1,
+          "trigger_time": 60,
+          "spawn_type": "Random",
+          "spawn_interval": 2.5,
+          "spawn_count_min": 2,
+          "spawn_count_max": 3,
+          "monster_id": 1003,
+          "weight": 40,
+          "hp_mult": 1.2,
+          "atk_mult": 1.1
+        },
+        {
+          "chapter_id": 1,
+          "phase": 1,
+          "trigger_time": 61,
+          "spawn_type": "Fixed",
+          "spawn_interval": null,
+          "spawn_count_min": 1,
+          "spawn_count_max": 1,
+          "monster_id": 1004,
+          "weight": null,
+          "hp_mult": 1.2,
+          "atk_mult": 1.1
+        },
+        {
+          "chapter_id": 1,
+          "phase": 2,
+          "trigger_time": 120,
+          "spawn_type": "Random",
+          "spawn_interval": 2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1001,
+          "weight": 60,
+          "hp_mult": 1.5,
+          "atk_mult": 1.3
+        },
+        {
+          "chapter_id": 1,
+          "phase": 2,
+          "trigger_time": 120,
+          "spawn_type": "Random",
+          "spawn_interval": 2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.5,
+          "atk_mult": 1.3
+        },
+        {
+          "chapter_id": 1,
+          "phase": 2,
+          "trigger_time": 120,
+          "spawn_type": "Random",
+          "spawn_interval": 2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1003,
+          "weight": 60,
+          "hp_mult": 1.5,
+          "atk_mult": 1.3
+        },
+        {
+          "chapter_id": 1,
+          "phase": 2,
+          "trigger_time": 120,
+          "spawn_type": "Random",
+          "spawn_interval": 2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1004,
+          "weight": 30,
+          "hp_mult": 1.5,
+          "atk_mult": 1.3
+        },
+        {
+          "chapter_id": 1,
+          "phase": 3,
+          "trigger_time": 180,
+          "spawn_type": "Repeat",
+          "spawn_interval": 2,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1001,
+          "weight": 50,
+          "hp_mult": 1.8,
+          "atk_mult": 1.5
+        },
+        {
+          "chapter_id": 1,
+          "phase": 3,
+          "trigger_time": 180,
+          "spawn_type": "Repeat",
+          "spawn_interval": 2,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1002,
+          "weight": 60,
+          "hp_mult": 1.8,
+          "atk_mult": 1.5
+        },
+        {
+          "chapter_id": 1,
+          "phase": 3,
+          "trigger_time": 180,
+          "spawn_type": "Repeat",
+          "spawn_interval": 2,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1003,
+          "weight": 70,
+          "hp_mult": 1.8,
+          "atk_mult": 1.5
+        },
+        {
+          "chapter_id": 1,
+          "phase": 3,
+          "trigger_time": 180,
+          "spawn_type": "Repeat",
+          "spawn_interval": 2,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1004,
+          "weight": 40,
+          "hp_mult": 1.8,
+          "atk_mult": 1.5
+        },
+        {
+          "chapter_id": 1,
+          "phase": 3,
+          "trigger_time": 180,
+          "spawn_type": "Repeat",
+          "spawn_interval": 2,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1008,
+          "weight": 50,
+          "hp_mult": 1.8,
+          "atk_mult": 1.5
+        },
+        {
+          "chapter_id": 2,
+          "phase": 0,
+          "trigger_time": 0,
+          "spawn_type": "Random",
+          "spawn_interval": 2.8,
+          "spawn_count_min": 1,
+          "spawn_count_max": 3,
+          "monster_id": 1001,
+          "weight": 80,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 2,
+          "phase": 0,
+          "trigger_time": 0,
+          "spawn_type": "Random",
+          "spawn_interval": 2.8,
+          "spawn_count_min": 1,
+          "spawn_count_max": 3,
+          "monster_id": 1002,
+          "weight": 90,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 2,
+          "phase": 0,
+          "trigger_time": 0,
+          "spawn_type": "Random",
+          "spawn_interval": 2.8,
+          "spawn_count_min": 1,
+          "spawn_count_max": 3,
+          "monster_id": 1003,
+          "weight": 50,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 2,
+          "phase": 0,
+          "trigger_time": 0,
+          "spawn_type": "Random",
+          "spawn_interval": 2.8,
+          "spawn_count_min": 1,
+          "spawn_count_max": 3,
+          "monster_id": 1008,
+          "weight": 60,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 2,
+          "phase": 1,
+          "trigger_time": 55,
+          "spawn_type": "Random",
+          "spawn_interval": 2.5,
+          "spawn_count_min": 2,
+          "spawn_count_max": 3,
+          "monster_id": 1001,
+          "weight": 60,
+          "hp_mult": 1.2,
+          "atk_mult": 1.1
+        },
+        {
+          "chapter_id": 2,
+          "phase": 1,
+          "trigger_time": 55,
+          "spawn_type": "Random",
+          "spawn_interval": 2.5,
+          "spawn_count_min": 2,
+          "spawn_count_max": 3,
+          "monster_id": 1002,
+          "weight": 80,
+          "hp_mult": 1.2,
+          "atk_mult": 1.1
+        },
+        {
+          "chapter_id": 2,
+          "phase": 1,
+          "trigger_time": 55,
+          "spawn_type": "Random",
+          "spawn_interval": 2.5,
+          "spawn_count_min": 2,
+          "spawn_count_max": 3,
+          "monster_id": 1003,
+          "weight": 60,
+          "hp_mult": 1.2,
+          "atk_mult": 1.1
+        },
+        {
+          "chapter_id": 2,
+          "phase": 1,
+          "trigger_time": 55,
+          "spawn_type": "Random",
+          "spawn_interval": 2.5,
+          "spawn_count_min": 2,
+          "spawn_count_max": 3,
+          "monster_id": 1004,
+          "weight": 30,
+          "hp_mult": 1.2,
+          "atk_mult": 1.1
+        },
+        {
+          "chapter_id": 2,
+          "phase": 1,
+          "trigger_time": 55,
+          "spawn_type": "Random",
+          "spawn_interval": 2.5,
+          "spawn_count_min": 2,
+          "spawn_count_max": 3,
+          "monster_id": 1008,
+          "weight": 50,
+          "hp_mult": 1.2,
+          "atk_mult": 1.1
+        },
+        {
+          "chapter_id": 2,
+          "phase": 2,
+          "trigger_time": 110,
+          "spawn_type": "Random",
+          "spawn_interval": 2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.5,
+          "atk_mult": 1.3
+        },
+        {
+          "chapter_id": 2,
+          "phase": 2,
+          "trigger_time": 110,
+          "spawn_type": "Random",
+          "spawn_interval": 2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1003,
+          "weight": 70,
+          "hp_mult": 1.5,
+          "atk_mult": 1.3
+        },
+        {
+          "chapter_id": 2,
+          "phase": 2,
+          "trigger_time": 110,
+          "spawn_type": "Random",
+          "spawn_interval": 2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1004,
+          "weight": 50,
+          "hp_mult": 1.5,
+          "atk_mult": 1.3
+        },
+        {
+          "chapter_id": 2,
+          "phase": 2,
+          "trigger_time": 110,
+          "spawn_type": "Random",
+          "spawn_interval": 2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1005,
+          "weight": 20,
+          "hp_mult": 1.5,
+          "atk_mult": 1.3
+        },
+        {
+          "chapter_id": 2,
+          "phase": 2,
+          "trigger_time": 111,
+          "spawn_type": "Fixed",
+          "spawn_interval": null,
+          "spawn_count_min": 1,
+          "spawn_count_max": 1,
+          "monster_id": 1006,
+          "weight": null,
+          "hp_mult": 1.5,
+          "atk_mult": 1.3
+        },
+        {
+          "chapter_id": 2,
+          "phase": 3,
+          "trigger_time": 170,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.8,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1002,
+          "weight": 60,
+          "hp_mult": 1.8,
+          "atk_mult": 1.5
+        },
+        {
+          "chapter_id": 2,
+          "phase": 3,
+          "trigger_time": 170,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.8,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1003,
+          "weight": 80,
+          "hp_mult": 1.8,
+          "atk_mult": 1.5
+        },
+        {
+          "chapter_id": 2,
+          "phase": 3,
+          "trigger_time": 170,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.8,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1004,
+          "weight": 60,
+          "hp_mult": 1.8,
+          "atk_mult": 1.5
+        },
+        {
+          "chapter_id": 2,
+          "phase": 3,
+          "trigger_time": 170,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.8,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1005,
+          "weight": 30,
+          "hp_mult": 1.8,
+          "atk_mult": 1.5
+        },
+        {
+          "chapter_id": 2,
+          "phase": 3,
+          "trigger_time": 170,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.8,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1007,
+          "weight": 25,
+          "hp_mult": 1.8,
+          "atk_mult": 1.5
+        },
+        {
+          "chapter_id": 3,
+          "phase": 0,
+          "trigger_time": 0,
+          "spawn_type": "Random",
+          "spawn_interval": 2.4,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1001,
+          "weight": 56,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 3,
+          "phase": 0,
+          "trigger_time": 0,
+          "spawn_type": "Random",
+          "spawn_interval": 2.4,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 3,
+          "phase": 0,
+          "trigger_time": 0,
+          "spawn_type": "Random",
+          "spawn_interval": 2.4,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1003,
+          "weight": 69,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 3,
+          "phase": 0,
+          "trigger_time": 0,
+          "spawn_type": "Random",
+          "spawn_interval": 2.4,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1004,
+          "weight": 49,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 3,
+          "phase": 0,
+          "trigger_time": 0,
+          "spawn_type": "Random",
+          "spawn_interval": 2.4,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1005,
+          "weight": 36,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 3,
+          "phase": 1,
+          "trigger_time": 50,
+          "spawn_type": "Random",
+          "spawn_interval": 2.1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1001,
+          "weight": 56,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 3,
+          "phase": 1,
+          "trigger_time": 50,
+          "spawn_type": "Random",
+          "spawn_interval": 2.1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 3,
+          "phase": 1,
+          "trigger_time": 50,
+          "spawn_type": "Random",
+          "spawn_interval": 2.1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1003,
+          "weight": 69,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 3,
+          "phase": 1,
+          "trigger_time": 50,
+          "spawn_type": "Random",
+          "spawn_interval": 2.1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1004,
+          "weight": 49,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 3,
+          "phase": 1,
+          "trigger_time": 50,
+          "spawn_type": "Random",
+          "spawn_interval": 2.1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1005,
+          "weight": 36,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 3,
+          "phase": 1,
+          "trigger_time": 50,
+          "spawn_type": "Random",
+          "spawn_interval": 2.1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1007,
+          "weight": 31,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 3,
+          "phase": 2,
+          "trigger_time": 100,
+          "spawn_type": "Random",
+          "spawn_interval": 1.8,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1001,
+          "weight": 56,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 3,
+          "phase": 2,
+          "trigger_time": 100,
+          "spawn_type": "Random",
+          "spawn_interval": 1.8,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 3,
+          "phase": 2,
+          "trigger_time": 100,
+          "spawn_type": "Random",
+          "spawn_interval": 1.8,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1003,
+          "weight": 69,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 3,
+          "phase": 2,
+          "trigger_time": 100,
+          "spawn_type": "Random",
+          "spawn_interval": 1.8,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1004,
+          "weight": 49,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 3,
+          "phase": 2,
+          "trigger_time": 100,
+          "spawn_type": "Random",
+          "spawn_interval": 1.8,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1005,
+          "weight": 36,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 3,
+          "phase": 2,
+          "trigger_time": 100,
+          "spawn_type": "Random",
+          "spawn_interval": 1.8,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1007,
+          "weight": 31,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 3,
+          "phase": 2,
+          "trigger_time": 100,
+          "spawn_type": "Random",
+          "spawn_interval": 1.8,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1006,
+          "weight": 13,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 3,
+          "phase": 3,
+          "trigger_time": 150,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.5,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1001,
+          "weight": 56,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 3,
+          "phase": 3,
+          "trigger_time": 150,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.5,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 3,
+          "phase": 3,
+          "trigger_time": 150,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.5,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1003,
+          "weight": 69,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 3,
+          "phase": 3,
+          "trigger_time": 150,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.5,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1004,
+          "weight": 49,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 3,
+          "phase": 3,
+          "trigger_time": 150,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.5,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1005,
+          "weight": 36,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 3,
+          "phase": 3,
+          "trigger_time": 150,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.5,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1007,
+          "weight": 31,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 3,
+          "phase": 3,
+          "trigger_time": 150,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.5,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1006,
+          "weight": 13,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 4,
+          "phase": 0,
+          "trigger_time": 5,
+          "spawn_type": "Random",
+          "spawn_interval": 2.2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1001,
+          "weight": 48,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 4,
+          "phase": 0,
+          "trigger_time": 5,
+          "spawn_type": "Random",
+          "spawn_interval": 2.2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 4,
+          "phase": 0,
+          "trigger_time": 5,
+          "spawn_type": "Random",
+          "spawn_interval": 2.2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1003,
+          "weight": 72,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 4,
+          "phase": 0,
+          "trigger_time": 5,
+          "spawn_type": "Random",
+          "spawn_interval": 2.2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1004,
+          "weight": 52,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 4,
+          "phase": 0,
+          "trigger_time": 5,
+          "spawn_type": "Random",
+          "spawn_interval": 2.2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1005,
+          "weight": 38,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 4,
+          "phase": 1,
+          "trigger_time": 55,
+          "spawn_type": "Random",
+          "spawn_interval": 1.9,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1001,
+          "weight": 48,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 4,
+          "phase": 1,
+          "trigger_time": 55,
+          "spawn_type": "Random",
+          "spawn_interval": 1.9,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 4,
+          "phase": 1,
+          "trigger_time": 55,
+          "spawn_type": "Random",
+          "spawn_interval": 1.9,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1003,
+          "weight": 72,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 4,
+          "phase": 1,
+          "trigger_time": 55,
+          "spawn_type": "Random",
+          "spawn_interval": 1.9,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1004,
+          "weight": 52,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 4,
+          "phase": 1,
+          "trigger_time": 55,
+          "spawn_type": "Random",
+          "spawn_interval": 1.9,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1005,
+          "weight": 38,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 4,
+          "phase": 1,
+          "trigger_time": 55,
+          "spawn_type": "Random",
+          "spawn_interval": 1.9,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1007,
+          "weight": 33,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 4,
+          "phase": 2,
+          "trigger_time": 105,
+          "spawn_type": "Random",
+          "spawn_interval": 1.6,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1001,
+          "weight": 48,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 4,
+          "phase": 2,
+          "trigger_time": 105,
+          "spawn_type": "Random",
+          "spawn_interval": 1.6,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 4,
+          "phase": 2,
+          "trigger_time": 105,
+          "spawn_type": "Random",
+          "spawn_interval": 1.6,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1003,
+          "weight": 72,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 4,
+          "phase": 2,
+          "trigger_time": 105,
+          "spawn_type": "Random",
+          "spawn_interval": 1.6,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1004,
+          "weight": 52,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 4,
+          "phase": 2,
+          "trigger_time": 105,
+          "spawn_type": "Random",
+          "spawn_interval": 1.6,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1005,
+          "weight": 38,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 4,
+          "phase": 2,
+          "trigger_time": 105,
+          "spawn_type": "Random",
+          "spawn_interval": 1.6,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1007,
+          "weight": 33,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 4,
+          "phase": 2,
+          "trigger_time": 105,
+          "spawn_type": "Random",
+          "spawn_interval": 1.6,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1006,
+          "weight": 14,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 4,
+          "phase": 3,
+          "trigger_time": 155,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.3,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1001,
+          "weight": 48,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 4,
+          "phase": 3,
+          "trigger_time": 155,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.3,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 4,
+          "phase": 3,
+          "trigger_time": 155,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.3,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1003,
+          "weight": 72,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 4,
+          "phase": 3,
+          "trigger_time": 155,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.3,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1004,
+          "weight": 52,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 4,
+          "phase": 3,
+          "trigger_time": 155,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.3,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1005,
+          "weight": 38,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 4,
+          "phase": 3,
+          "trigger_time": 155,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.3,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1007,
+          "weight": 33,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 4,
+          "phase": 3,
+          "trigger_time": 155,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.3,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1006,
+          "weight": 14,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 5,
+          "phase": 0,
+          "trigger_time": 10,
+          "spawn_type": "Random",
+          "spawn_interval": 2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1001,
+          "weight": 40,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 5,
+          "phase": 0,
+          "trigger_time": 10,
+          "spawn_type": "Random",
+          "spawn_interval": 2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 5,
+          "phase": 0,
+          "trigger_time": 10,
+          "spawn_type": "Random",
+          "spawn_interval": 2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1003,
+          "weight": 75,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 5,
+          "phase": 0,
+          "trigger_time": 10,
+          "spawn_type": "Random",
+          "spawn_interval": 2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1004,
+          "weight": 55,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 5,
+          "phase": 0,
+          "trigger_time": 10,
+          "spawn_type": "Random",
+          "spawn_interval": 2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 4,
+          "monster_id": 1005,
+          "weight": 40,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 5,
+          "phase": 1,
+          "trigger_time": 60,
+          "spawn_type": "Random",
+          "spawn_interval": 1.7,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1001,
+          "weight": 40,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 5,
+          "phase": 1,
+          "trigger_time": 60,
+          "spawn_type": "Random",
+          "spawn_interval": 1.7,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 5,
+          "phase": 1,
+          "trigger_time": 60,
+          "spawn_type": "Random",
+          "spawn_interval": 1.7,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1003,
+          "weight": 75,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 5,
+          "phase": 1,
+          "trigger_time": 60,
+          "spawn_type": "Random",
+          "spawn_interval": 1.7,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1004,
+          "weight": 55,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 5,
+          "phase": 1,
+          "trigger_time": 60,
+          "spawn_type": "Random",
+          "spawn_interval": 1.7,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1005,
+          "weight": 40,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 5,
+          "phase": 1,
+          "trigger_time": 60,
+          "spawn_type": "Random",
+          "spawn_interval": 1.7,
+          "spawn_count_min": 3,
+          "spawn_count_max": 5,
+          "monster_id": 1007,
+          "weight": 35,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 5,
+          "phase": 2,
+          "trigger_time": 110,
+          "spawn_type": "Random",
+          "spawn_interval": 1.4,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1001,
+          "weight": 40,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 5,
+          "phase": 2,
+          "trigger_time": 110,
+          "spawn_type": "Random",
+          "spawn_interval": 1.4,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 5,
+          "phase": 2,
+          "trigger_time": 110,
+          "spawn_type": "Random",
+          "spawn_interval": 1.4,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1003,
+          "weight": 75,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 5,
+          "phase": 2,
+          "trigger_time": 110,
+          "spawn_type": "Random",
+          "spawn_interval": 1.4,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1004,
+          "weight": 55,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 5,
+          "phase": 2,
+          "trigger_time": 110,
+          "spawn_type": "Random",
+          "spawn_interval": 1.4,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1005,
+          "weight": 40,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 5,
+          "phase": 2,
+          "trigger_time": 110,
+          "spawn_type": "Random",
+          "spawn_interval": 1.4,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1007,
+          "weight": 35,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 5,
+          "phase": 2,
+          "trigger_time": 110,
+          "spawn_type": "Random",
+          "spawn_interval": 1.4,
+          "spawn_count_min": 4,
+          "spawn_count_max": 6,
+          "monster_id": 1006,
+          "weight": 15,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 5,
+          "phase": 3,
+          "trigger_time": 160,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1001,
+          "weight": 40,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 5,
+          "phase": 3,
+          "trigger_time": 160,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 5,
+          "phase": 3,
+          "trigger_time": 160,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1003,
+          "weight": 75,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 5,
+          "phase": 3,
+          "trigger_time": 160,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1004,
+          "weight": 55,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 5,
+          "phase": 3,
+          "trigger_time": 160,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1005,
+          "weight": 40,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 5,
+          "phase": 3,
+          "trigger_time": 160,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1007,
+          "weight": 35,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 5,
+          "phase": 3,
+          "trigger_time": 160,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1.1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 7,
+          "monster_id": 1006,
+          "weight": 15,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 6,
+          "phase": 0,
+          "trigger_time": 15,
+          "spawn_type": "Random",
+          "spawn_interval": 1.8,
+          "spawn_count_min": 2,
+          "spawn_count_max": 5,
+          "monster_id": 1001,
+          "weight": 32,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 6,
+          "phase": 0,
+          "trigger_time": 15,
+          "spawn_type": "Random",
+          "spawn_interval": 1.8,
+          "spawn_count_min": 2,
+          "spawn_count_max": 5,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 6,
+          "phase": 0,
+          "trigger_time": 15,
+          "spawn_type": "Random",
+          "spawn_interval": 1.8,
+          "spawn_count_min": 2,
+          "spawn_count_max": 5,
+          "monster_id": 1003,
+          "weight": 78,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 6,
+          "phase": 0,
+          "trigger_time": 15,
+          "spawn_type": "Random",
+          "spawn_interval": 1.8,
+          "spawn_count_min": 2,
+          "spawn_count_max": 5,
+          "monster_id": 1004,
+          "weight": 58,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 6,
+          "phase": 0,
+          "trigger_time": 15,
+          "spawn_type": "Random",
+          "spawn_interval": 1.8,
+          "spawn_count_min": 2,
+          "spawn_count_max": 5,
+          "monster_id": 1005,
+          "weight": 42,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 6,
+          "phase": 1,
+          "trigger_time": 65,
+          "spawn_type": "Random",
+          "spawn_interval": 1.5,
+          "spawn_count_min": 3,
+          "spawn_count_max": 6,
+          "monster_id": 1001,
+          "weight": 32,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 6,
+          "phase": 1,
+          "trigger_time": 65,
+          "spawn_type": "Random",
+          "spawn_interval": 1.5,
+          "spawn_count_min": 3,
+          "spawn_count_max": 6,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 6,
+          "phase": 1,
+          "trigger_time": 65,
+          "spawn_type": "Random",
+          "spawn_interval": 1.5,
+          "spawn_count_min": 3,
+          "spawn_count_max": 6,
+          "monster_id": 1003,
+          "weight": 78,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 6,
+          "phase": 1,
+          "trigger_time": 65,
+          "spawn_type": "Random",
+          "spawn_interval": 1.5,
+          "spawn_count_min": 3,
+          "spawn_count_max": 6,
+          "monster_id": 1004,
+          "weight": 58,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 6,
+          "phase": 1,
+          "trigger_time": 65,
+          "spawn_type": "Random",
+          "spawn_interval": 1.5,
+          "spawn_count_min": 3,
+          "spawn_count_max": 6,
+          "monster_id": 1005,
+          "weight": 42,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 6,
+          "phase": 1,
+          "trigger_time": 65,
+          "spawn_type": "Random",
+          "spawn_interval": 1.5,
+          "spawn_count_min": 3,
+          "spawn_count_max": 6,
+          "monster_id": 1007,
+          "weight": 37,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 6,
+          "phase": 2,
+          "trigger_time": 115,
+          "spawn_type": "Random",
+          "spawn_interval": 1.2,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1001,
+          "weight": 32,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 6,
+          "phase": 2,
+          "trigger_time": 115,
+          "spawn_type": "Random",
+          "spawn_interval": 1.2,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 6,
+          "phase": 2,
+          "trigger_time": 115,
+          "spawn_type": "Random",
+          "spawn_interval": 1.2,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1003,
+          "weight": 78,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 6,
+          "phase": 2,
+          "trigger_time": 115,
+          "spawn_type": "Random",
+          "spawn_interval": 1.2,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1004,
+          "weight": 58,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 6,
+          "phase": 2,
+          "trigger_time": 115,
+          "spawn_type": "Random",
+          "spawn_interval": 1.2,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1005,
+          "weight": 42,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 6,
+          "phase": 2,
+          "trigger_time": 115,
+          "spawn_type": "Random",
+          "spawn_interval": 1.2,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1007,
+          "weight": 37,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 6,
+          "phase": 2,
+          "trigger_time": 115,
+          "spawn_type": "Random",
+          "spawn_interval": 1.2,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1006,
+          "weight": 16,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 6,
+          "phase": 3,
+          "trigger_time": 165,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1001,
+          "weight": 32,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 6,
+          "phase": 3,
+          "trigger_time": 165,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 6,
+          "phase": 3,
+          "trigger_time": 165,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1003,
+          "weight": 78,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 6,
+          "phase": 3,
+          "trigger_time": 165,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1004,
+          "weight": 58,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 6,
+          "phase": 3,
+          "trigger_time": 165,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1005,
+          "weight": 42,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 6,
+          "phase": 3,
+          "trigger_time": 165,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1007,
+          "weight": 37,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 6,
+          "phase": 3,
+          "trigger_time": 165,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1006,
+          "weight": 16,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 7,
+          "phase": 0,
+          "trigger_time": 20,
+          "spawn_type": "Random",
+          "spawn_interval": 1.6,
+          "spawn_count_min": 2,
+          "spawn_count_max": 5,
+          "monster_id": 1001,
+          "weight": 24,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 7,
+          "phase": 0,
+          "trigger_time": 20,
+          "spawn_type": "Random",
+          "spawn_interval": 1.6,
+          "spawn_count_min": 2,
+          "spawn_count_max": 5,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 7,
+          "phase": 0,
+          "trigger_time": 20,
+          "spawn_type": "Random",
+          "spawn_interval": 1.6,
+          "spawn_count_min": 2,
+          "spawn_count_max": 5,
+          "monster_id": 1003,
+          "weight": 81,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 7,
+          "phase": 0,
+          "trigger_time": 20,
+          "spawn_type": "Random",
+          "spawn_interval": 1.6,
+          "spawn_count_min": 2,
+          "spawn_count_max": 5,
+          "monster_id": 1004,
+          "weight": 61,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 7,
+          "phase": 0,
+          "trigger_time": 20,
+          "spawn_type": "Random",
+          "spawn_interval": 1.6,
+          "spawn_count_min": 2,
+          "spawn_count_max": 5,
+          "monster_id": 1005,
+          "weight": 44,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 7,
+          "phase": 1,
+          "trigger_time": 70,
+          "spawn_type": "Random",
+          "spawn_interval": 1.3,
+          "spawn_count_min": 3,
+          "spawn_count_max": 6,
+          "monster_id": 1001,
+          "weight": 24,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 7,
+          "phase": 1,
+          "trigger_time": 70,
+          "spawn_type": "Random",
+          "spawn_interval": 1.3,
+          "spawn_count_min": 3,
+          "spawn_count_max": 6,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 7,
+          "phase": 1,
+          "trigger_time": 70,
+          "spawn_type": "Random",
+          "spawn_interval": 1.3,
+          "spawn_count_min": 3,
+          "spawn_count_max": 6,
+          "monster_id": 1003,
+          "weight": 81,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 7,
+          "phase": 1,
+          "trigger_time": 70,
+          "spawn_type": "Random",
+          "spawn_interval": 1.3,
+          "spawn_count_min": 3,
+          "spawn_count_max": 6,
+          "monster_id": 1004,
+          "weight": 61,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 7,
+          "phase": 1,
+          "trigger_time": 70,
+          "spawn_type": "Random",
+          "spawn_interval": 1.3,
+          "spawn_count_min": 3,
+          "spawn_count_max": 6,
+          "monster_id": 1005,
+          "weight": 44,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 7,
+          "phase": 1,
+          "trigger_time": 70,
+          "spawn_type": "Random",
+          "spawn_interval": 1.3,
+          "spawn_count_min": 3,
+          "spawn_count_max": 6,
+          "monster_id": 1007,
+          "weight": 39,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 7,
+          "phase": 2,
+          "trigger_time": 120,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1001,
+          "weight": 24,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 7,
+          "phase": 2,
+          "trigger_time": 120,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 7,
+          "phase": 2,
+          "trigger_time": 120,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1003,
+          "weight": 81,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 7,
+          "phase": 2,
+          "trigger_time": 120,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1004,
+          "weight": 61,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 7,
+          "phase": 2,
+          "trigger_time": 120,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1005,
+          "weight": 44,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 7,
+          "phase": 2,
+          "trigger_time": 120,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1007,
+          "weight": 39,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 7,
+          "phase": 2,
+          "trigger_time": 120,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1006,
+          "weight": 17,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 7,
+          "phase": 3,
+          "trigger_time": 170,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1001,
+          "weight": 24,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 7,
+          "phase": 3,
+          "trigger_time": 170,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 7,
+          "phase": 3,
+          "trigger_time": 170,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1003,
+          "weight": 81,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 7,
+          "phase": 3,
+          "trigger_time": 170,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1004,
+          "weight": 61,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 7,
+          "phase": 3,
+          "trigger_time": 170,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1005,
+          "weight": 44,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 7,
+          "phase": 3,
+          "trigger_time": 170,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1007,
+          "weight": 39,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 7,
+          "phase": 3,
+          "trigger_time": 170,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1006,
+          "weight": 17,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 8,
+          "phase": 0,
+          "trigger_time": 25,
+          "spawn_type": "Random",
+          "spawn_interval": 1.4,
+          "spawn_count_min": 2,
+          "spawn_count_max": 5,
+          "monster_id": 1001,
+          "weight": 16,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 8,
+          "phase": 0,
+          "trigger_time": 25,
+          "spawn_type": "Random",
+          "spawn_interval": 1.4,
+          "spawn_count_min": 2,
+          "spawn_count_max": 5,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 8,
+          "phase": 0,
+          "trigger_time": 25,
+          "spawn_type": "Random",
+          "spawn_interval": 1.4,
+          "spawn_count_min": 2,
+          "spawn_count_max": 5,
+          "monster_id": 1003,
+          "weight": 84,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 8,
+          "phase": 0,
+          "trigger_time": 25,
+          "spawn_type": "Random",
+          "spawn_interval": 1.4,
+          "spawn_count_min": 2,
+          "spawn_count_max": 5,
+          "monster_id": 1004,
+          "weight": 64,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 8,
+          "phase": 0,
+          "trigger_time": 25,
+          "spawn_type": "Random",
+          "spawn_interval": 1.4,
+          "spawn_count_min": 2,
+          "spawn_count_max": 5,
+          "monster_id": 1005,
+          "weight": 46,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 8,
+          "phase": 1,
+          "trigger_time": 75,
+          "spawn_type": "Random",
+          "spawn_interval": 1.1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 6,
+          "monster_id": 1001,
+          "weight": 16,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 8,
+          "phase": 1,
+          "trigger_time": 75,
+          "spawn_type": "Random",
+          "spawn_interval": 1.1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 6,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 8,
+          "phase": 1,
+          "trigger_time": 75,
+          "spawn_type": "Random",
+          "spawn_interval": 1.1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 6,
+          "monster_id": 1003,
+          "weight": 84,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 8,
+          "phase": 1,
+          "trigger_time": 75,
+          "spawn_type": "Random",
+          "spawn_interval": 1.1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 6,
+          "monster_id": 1004,
+          "weight": 64,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 8,
+          "phase": 1,
+          "trigger_time": 75,
+          "spawn_type": "Random",
+          "spawn_interval": 1.1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 6,
+          "monster_id": 1005,
+          "weight": 46,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 8,
+          "phase": 1,
+          "trigger_time": 75,
+          "spawn_type": "Random",
+          "spawn_interval": 1.1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 6,
+          "monster_id": 1007,
+          "weight": 41,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 8,
+          "phase": 2,
+          "trigger_time": 125,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1001,
+          "weight": 16,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 8,
+          "phase": 2,
+          "trigger_time": 125,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 8,
+          "phase": 2,
+          "trigger_time": 125,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1003,
+          "weight": 84,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 8,
+          "phase": 2,
+          "trigger_time": 125,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1004,
+          "weight": 64,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 8,
+          "phase": 2,
+          "trigger_time": 125,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1005,
+          "weight": 46,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 8,
+          "phase": 2,
+          "trigger_time": 125,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1007,
+          "weight": 41,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 8,
+          "phase": 2,
+          "trigger_time": 125,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 7,
+          "monster_id": 1006,
+          "weight": 18,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 8,
+          "phase": 3,
+          "trigger_time": 175,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1001,
+          "weight": 16,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 8,
+          "phase": 3,
+          "trigger_time": 175,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 8,
+          "phase": 3,
+          "trigger_time": 175,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1003,
+          "weight": 84,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 8,
+          "phase": 3,
+          "trigger_time": 175,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1004,
+          "weight": 64,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 8,
+          "phase": 3,
+          "trigger_time": 175,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1005,
+          "weight": 46,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 8,
+          "phase": 3,
+          "trigger_time": 175,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1007,
+          "weight": 41,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 8,
+          "phase": 3,
+          "trigger_time": 175,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1006,
+          "weight": 18,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 9,
+          "phase": 0,
+          "trigger_time": 30,
+          "spawn_type": "Random",
+          "spawn_interval": 1.2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 6,
+          "monster_id": 1001,
+          "weight": 10,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 9,
+          "phase": 0,
+          "trigger_time": 30,
+          "spawn_type": "Random",
+          "spawn_interval": 1.2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 6,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 9,
+          "phase": 0,
+          "trigger_time": 30,
+          "spawn_type": "Random",
+          "spawn_interval": 1.2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 6,
+          "monster_id": 1003,
+          "weight": 87,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 9,
+          "phase": 0,
+          "trigger_time": 30,
+          "spawn_type": "Random",
+          "spawn_interval": 1.2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 6,
+          "monster_id": 1004,
+          "weight": 67,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 9,
+          "phase": 0,
+          "trigger_time": 30,
+          "spawn_type": "Random",
+          "spawn_interval": 1.2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 6,
+          "monster_id": 1005,
+          "weight": 48,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 9,
+          "phase": 1,
+          "trigger_time": 80,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 7,
+          "monster_id": 1001,
+          "weight": 10,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 9,
+          "phase": 1,
+          "trigger_time": 80,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 7,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 9,
+          "phase": 1,
+          "trigger_time": 80,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 7,
+          "monster_id": 1003,
+          "weight": 87,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 9,
+          "phase": 1,
+          "trigger_time": 80,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 7,
+          "monster_id": 1004,
+          "weight": 67,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 9,
+          "phase": 1,
+          "trigger_time": 80,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 7,
+          "monster_id": 1005,
+          "weight": 48,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 9,
+          "phase": 1,
+          "trigger_time": 80,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 7,
+          "monster_id": 1007,
+          "weight": 43,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 9,
+          "phase": 2,
+          "trigger_time": 130,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 8,
+          "monster_id": 1001,
+          "weight": 10,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 9,
+          "phase": 2,
+          "trigger_time": 130,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 8,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 9,
+          "phase": 2,
+          "trigger_time": 130,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 8,
+          "monster_id": 1003,
+          "weight": 87,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 9,
+          "phase": 2,
+          "trigger_time": 130,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 8,
+          "monster_id": 1004,
+          "weight": 67,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 9,
+          "phase": 2,
+          "trigger_time": 130,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 8,
+          "monster_id": 1005,
+          "weight": 48,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 9,
+          "phase": 2,
+          "trigger_time": 130,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 8,
+          "monster_id": 1007,
+          "weight": 43,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 9,
+          "phase": 2,
+          "trigger_time": 130,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 8,
+          "monster_id": 1006,
+          "weight": 19,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 9,
+          "phase": 3,
+          "trigger_time": 180,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1001,
+          "weight": 10,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 9,
+          "phase": 3,
+          "trigger_time": 180,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 9,
+          "phase": 3,
+          "trigger_time": 180,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1003,
+          "weight": 87,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 9,
+          "phase": 3,
+          "trigger_time": 180,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1004,
+          "weight": 67,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 9,
+          "phase": 3,
+          "trigger_time": 180,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1005,
+          "weight": 48,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 9,
+          "phase": 3,
+          "trigger_time": 180,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1007,
+          "weight": 43,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 9,
+          "phase": 3,
+          "trigger_time": 180,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1006,
+          "weight": 19,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 10,
+          "phase": 0,
+          "trigger_time": 35,
+          "spawn_type": "Random",
+          "spawn_interval": 1.2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 6,
+          "monster_id": 1001,
+          "weight": 10,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 10,
+          "phase": 0,
+          "trigger_time": 35,
+          "spawn_type": "Random",
+          "spawn_interval": 1.2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 6,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 10,
+          "phase": 0,
+          "trigger_time": 35,
+          "spawn_type": "Random",
+          "spawn_interval": 1.2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 6,
+          "monster_id": 1003,
+          "weight": 90,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 10,
+          "phase": 0,
+          "trigger_time": 35,
+          "spawn_type": "Random",
+          "spawn_interval": 1.2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 6,
+          "monster_id": 1004,
+          "weight": 70,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 10,
+          "phase": 0,
+          "trigger_time": 35,
+          "spawn_type": "Random",
+          "spawn_interval": 1.2,
+          "spawn_count_min": 2,
+          "spawn_count_max": 6,
+          "monster_id": 1005,
+          "weight": 50,
+          "hp_mult": 1,
+          "atk_mult": 1
+        },
+        {
+          "chapter_id": 10,
+          "phase": 1,
+          "trigger_time": 85,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 7,
+          "monster_id": 1001,
+          "weight": 10,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 10,
+          "phase": 1,
+          "trigger_time": 85,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 7,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 10,
+          "phase": 1,
+          "trigger_time": 85,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 7,
+          "monster_id": 1003,
+          "weight": 90,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 10,
+          "phase": 1,
+          "trigger_time": 85,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 7,
+          "monster_id": 1004,
+          "weight": 70,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 10,
+          "phase": 1,
+          "trigger_time": 85,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 7,
+          "monster_id": 1005,
+          "weight": 50,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 10,
+          "phase": 1,
+          "trigger_time": 85,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 3,
+          "spawn_count_max": 7,
+          "monster_id": 1007,
+          "weight": 45,
+          "hp_mult": 1.3,
+          "atk_mult": 1.2
+        },
+        {
+          "chapter_id": 10,
+          "phase": 2,
+          "trigger_time": 135,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 8,
+          "monster_id": 1001,
+          "weight": 10,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 10,
+          "phase": 2,
+          "trigger_time": 135,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 8,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 10,
+          "phase": 2,
+          "trigger_time": 135,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 8,
+          "monster_id": 1003,
+          "weight": 90,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 10,
+          "phase": 2,
+          "trigger_time": 135,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 8,
+          "monster_id": 1004,
+          "weight": 70,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 10,
+          "phase": 2,
+          "trigger_time": 135,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 8,
+          "monster_id": 1005,
+          "weight": 50,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 10,
+          "phase": 2,
+          "trigger_time": 135,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 8,
+          "monster_id": 1007,
+          "weight": 45,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 10,
+          "phase": 2,
+          "trigger_time": 135,
+          "spawn_type": "Random",
+          "spawn_interval": 1,
+          "spawn_count_min": 4,
+          "spawn_count_max": 8,
+          "monster_id": 1006,
+          "weight": 20,
+          "hp_mult": 1.6,
+          "atk_mult": 1.4
+        },
+        {
+          "chapter_id": 10,
+          "phase": 3,
+          "trigger_time": 185,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1001,
+          "weight": 10,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 10,
+          "phase": 3,
+          "trigger_time": 185,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1002,
+          "weight": 70,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 10,
+          "phase": 3,
+          "trigger_time": 185,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1003,
+          "weight": 90,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 10,
+          "phase": 3,
+          "trigger_time": 185,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1004,
+          "weight": 70,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 10,
+          "phase": 3,
+          "trigger_time": 185,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1005,
+          "weight": 50,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 10,
+          "phase": 3,
+          "trigger_time": 185,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1007,
+          "weight": 45,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        },
+        {
+          "chapter_id": 10,
+          "phase": 3,
+          "trigger_time": 185,
+          "spawn_type": "Repeat",
+          "spawn_interval": 1,
+          "spawn_count_min": 5,
+          "spawn_count_max": 8,
+          "monster_id": 1006,
+          "weight": 20,
+          "hp_mult": 1.9,
+          "atk_mult": 1.6
+        }
+      ]
+    },
+    "PermanentUpgrade": {
+      "columns": [
+        "perm_id",
+        "perm_name",
+        "effect_type",
+        "effect_value",
+        "cost"
+      ],
+      "types": [
+        "int",
+        "string",
+        "enum:PermEffectType",
+        "float",
+        "int"
+      ],
+      "rows": [
+        {
+          "perm_id": 1,
+          "perm_name": "체력 강화 I",
+          "effect_type": "HpUp",
+          "effect_value": 15,
+          "cost": 10
+        },
+        {
+          "perm_id": 2,
+          "perm_name": "골드 보유량 I",
+          "effect_type": "GoldCapUp",
+          "effect_value": 10,
+          "cost": 15
+        },
+        {
+          "perm_id": 3,
+          "perm_name": "이동 속도 I",
+          "effect_type": "MoveSpeedUp",
+          "effect_value": 15,
+          "cost": 20
+        },
+        {
+          "perm_id": 4,
+          "perm_name": "공격력 I",
+          "effect_type": "AtkUp",
+          "effect_value": 10,
+          "cost": 25
+        },
+        {
+          "perm_id": 5,
+          "perm_name": "공격 속도 I",
+          "effect_type": "AtkSpeedUp",
+          "effect_value": 10,
+          "cost": 30
+        },
+        {
+          "perm_id": 6,
+          "perm_name": "골드 수집 범위 I",
+          "effect_type": "GoldCollectRangeUp",
+          "effect_value": 15,
+          "cost": 35
+        },
+        {
+          "perm_id": 7,
+          "perm_name": "시작 골드",
+          "effect_type": "StartGoldUp",
+          "effect_value": 20,
+          "cost": 40
+        },
+        {
+          "perm_id": 8,
+          "perm_name": "체력 강화 II",
+          "effect_type": "HpUp",
+          "effect_value": 20,
+          "cost": 50
+        },
+        {
+          "perm_id": 9,
+          "perm_name": "공격력 II",
+          "effect_type": "AtkUp",
+          "effect_value": 15,
+          "cost": 60
+        },
+        {
+          "perm_id": 10,
+          "perm_name": "골드 보유량 II",
+          "effect_type": "GoldCapUp",
+          "effect_value": 15,
+          "cost": 70
+        },
+        {
+          "perm_id": 11,
+          "perm_name": "이동 속도 II",
+          "effect_type": "MoveSpeedUp",
+          "effect_value": 20,
+          "cost": 85
+        },
+        {
+          "perm_id": 12,
+          "perm_name": "공격 속도 II",
+          "effect_type": "AtkSpeedUp",
+          "effect_value": 15,
+          "cost": 100
+        },
+        {
+          "perm_id": 13,
+          "perm_name": "골드 수집 범위 II",
+          "effect_type": "GoldCollectRangeUp",
+          "effect_value": 20,
+          "cost": 120
+        },
+        {
+          "perm_id": 14,
+          "perm_name": "시작 골드 II",
+          "effect_type": "StartGoldUp",
+          "effect_value": 30,
+          "cost": 140
+        },
+        {
+          "perm_id": 15,
+          "perm_name": "체력 강화 III",
+          "effect_type": "HpUp",
+          "effect_value": 25,
+          "cost": 170
+        }
+      ]
+    },
+    "BmIap": {
+      "columns": [
+        "iap_id",
+        "iap_name",
+        "iap_type",
+        "price_usd",
+        "reward_type",
+        "reward_amount",
+        "bonus_text"
+      ],
+      "types": [
+        "int",
+        "string",
+        "enum:IapType",
+        "float",
+        "enum:RewardType",
+        "int",
+        "string"
+      ],
+      "rows": [
+        {
+          "iap_id": 4001,
+          "iap_name": "영구 재화 소량",
+          "iap_type": "PermCurrency",
+          "price_usd": 0.99,
+          "reward_type": "PermCurrency",
+          "reward_amount": 10,
+          "bonus_text": null
+        },
+        {
+          "iap_id": 4002,
+          "iap_name": "영구 재화 중량",
+          "iap_type": "PermCurrency",
+          "price_usd": 4.99,
+          "reward_type": "PermCurrency",
+          "reward_amount": 60,
+          "bonus_text": "+20% 보너스"
+        },
+        {
+          "iap_id": 4003,
+          "iap_name": "영구 재화 대량",
+          "iap_type": "PermCurrency",
+          "price_usd": 9.99,
+          "reward_type": "PermCurrency",
+          "reward_amount": 140,
+          "bonus_text": "+40% 보너스"
+        },
+        {
+          "iap_id": 4004,
+          "iap_name": "영구 재화 특대",
+          "iap_type": "PermCurrency",
+          "price_usd": 19.99,
+          "reward_type": "PermCurrency",
+          "reward_amount": 320,
+          "bonus_text": "+60% 보너스"
+        },
+        {
+          "iap_id": 4005,
+          "iap_name": "스타터 패키지",
+          "iap_type": "StarterPack",
+          "price_usd": 2.99,
+          "reward_type": "PermCurrency",
+          "reward_amount": 50,
+          "bonus_text": "1회 한정 / 영구재화 50 + 골드 보유량 버프"
+        },
+        {
+          "iap_id": 4006,
+          "iap_name": "주간 특가",
+          "iap_type": "SpecialOffer",
+          "price_usd": 4.99,
+          "reward_type": "PermCurrency",
+          "reward_amount": 80,
+          "bonus_text": "주 1회 한정"
+        }
+      ]
+    },
+    "BmAd": {
+      "columns": [
+        "ad_id",
+        "ad_name",
+        "ad_type",
+        "reward_type",
+        "reward_value",
+        "daily_limit"
+      ],
+      "types": [
+        "int",
+        "string",
+        "enum:AdType",
+        "enum:RewardType",
+        "string",
+        "int"
+      ],
+      "rows": [
+        {
+          "ad_id": 6001,
+          "ad_name": "골드 보유량 일시 증가",
+          "ad_type": "Rewarded",
+          "reward_type": "GoldCapBuff",
+          "reward_value": "30초간 보유량 +50%",
+          "daily_limit": 3
+        },
+        {
+          "ad_id": 6002,
+          "ad_name": "부활",
+          "ad_type": "Rewarded",
+          "reward_type": "Revive",
+          "reward_value": "현재 위치에서 부활 (HP 50%)",
+          "daily_limit": 1
+        },
+        {
+          "ad_id": 6003,
+          "ad_name": "클리어 보상 2배",
+          "ad_type": "Rewarded",
+          "reward_type": "RewardDouble",
+          "reward_value": "영구 재화 보상 2배",
+          "daily_limit": 1
+        },
+        {
+          "ad_id": 6004,
+          "ad_name": "챕터 시작 골드",
+          "ad_type": "Rewarded",
+          "reward_type": "Gold",
+          "reward_value": "시작 시 골드 15 지급",
+          "daily_limit": 1
+        },
+        {
+          "ad_id": 6005,
+          "ad_name": "챕터 종료 전면광고",
+          "ad_type": "Interstitial",
+          "reward_type": "PermCurrency",
+          "reward_value": "영구 재화 2 지급",
+          "daily_limit": 99
+        }
+      ]
+    }
+  }
+}

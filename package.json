@@ -1,0 +1,21 @@
+{
+  "name": "hero-siege-mvp",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "build:tables": "node scripts/build-tables.mjs",
+    "tables": "npm run build:tables"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.0"
+  }
+}
